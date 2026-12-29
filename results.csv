@@ -1,0 +1,10 @@
+profile_tokens,metric,input_tokens,output_tokens,tok_s,cold_ttft_ms,cached_ttft_ms
+32768,end_to_end,,8192,124.86,,
+32768,end_to_end,,8192,128.11,,
+32768,end_to_end,,8192,129.09,,
+262144,end_to_end,,8192,122.38,,
+262144,end_to_end,,8192,124.47,,
+262144,end_to_end,,8192,124.18,,
+262144,decode,31373,,83.4,47349,803
+262144,decode,105023,,60.6,172789,1160
+262144,decode,248980,,61.8,447799,1163
